@@ -12,13 +12,14 @@ import { UserCard } from "./UserCard";
 import { CardWrapper } from "./CardWrapper";
 import { UserDetails } from "./UserDetails";
 import { RoleLists } from "./RoleLists";
+import { NameLists } from "./NameLists";
 import "./index.css";
 
 function App() {
   return (
     <div>
+      <NameLists />
       <RoleLists />
-
       <UserDetails
         name="Spiderman"
         isOnline={true}
