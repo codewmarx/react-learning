@@ -1,0 +1,16 @@
+.alert {
+  font-size: 15px;
+  padding: 12px 20px;
+  color: white;
+  border-radius: 8px;
+  margin-top: 15px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.success {
+  background-color: #038d35;
+}
+
+.error {
+  background-color: #590438;
+}

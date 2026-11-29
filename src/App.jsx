@@ -14,6 +14,7 @@ import { UserDetails } from "./UserDetails";
 import { RoleLists } from "./RoleLists";
 import { NameLists } from "./NameLists";
 import { Alert } from "./Alert";
+import { NewButton } from "./NewButton";
 import "./index.css";
 
 function App() {
@@ -21,6 +22,7 @@ function App() {
     <div>
       <Alert type="success">Your changes have been made!</Alert>
       <Alert type="error">Something went wrong!</Alert>
+      <NewButton></NewButton>
 
       {/* <NameLists />
       <RoleLists />
