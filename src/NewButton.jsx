@@ -1,3 +1,3 @@
 export const NewButton = () => {
-  return <button className="error">Click Me</button>;
+  return <button className="btn">Click Me</button>;
 };

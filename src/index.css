@@ -92,6 +92,8 @@ h2 {
 }
 
 button {
+  cursor: pointer;
+  background-color: #000000;
   padding: 13px 24px;
   margin-top: 15px;
   border: none;
