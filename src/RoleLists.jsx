@@ -28,7 +28,7 @@ export const RoleLists = () => {
 
   const roleElements = range.map((designation) => {
     return (
-      <div>
+      <div key={designation.id}>
         <h3>Role: {designation.name}</h3>
         <p>Salary: {designation.salary}</p>
       </div>
