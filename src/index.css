@@ -37,10 +37,6 @@
     --shadow:
       rgba(0, 0, 0, 0.4) 0 10px 15px -3px, rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
   }
-
-  #social .button-icon {
-    filter: invert(1) brightness(2);
-  }
 }
 
 body {
@@ -48,14 +44,12 @@ body {
 }
 
 #root {
-  width: 1126px;
+  padding: 15px;
+  width: 530px;
   max-width: 100%;
   margin: 0 auto;
   text-align: center;
   min-height: 100svh;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
   box-sizing: border-box;
 }
 

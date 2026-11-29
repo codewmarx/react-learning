@@ -13,12 +13,16 @@ import { CardWrapper } from "./CardWrapper";
 import { UserDetails } from "./UserDetails";
 import { RoleLists } from "./RoleLists";
 import { NameLists } from "./NameLists";
+import { Alert } from "./Alert";
 import "./index.css";
 
 function App() {
   return (
     <div>
-      <NameLists />
+      <Alert type="success">Your changes have been made!</Alert>
+      <Alert type="error">Something went wrong!</Alert>
+
+      {/* <NameLists />
       <RoleLists />
       <UserDetails
         name="Spiderman"
@@ -33,8 +37,7 @@ function App() {
         hideOffline={true}
         isPremium={true}
         role="admin"
-      />
-
+      /> */}
       {/* <CardWrapper title="Personal Details:">
         <p>Black America</p>
         <p>Mamba</p>
