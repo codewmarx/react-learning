@@ -15,11 +15,13 @@ import { RoleLists } from "./RoleLists";
 import { NameLists } from "./NameLists";
 import { Alert } from "./Alert";
 import { NewButton } from "./NewButton";
+import { CustomButton } from "./CustomButton";
 import "./index.css";
 
 function App() {
   return (
     <div>
+      <CustomButton></CustomButton>
       <Alert type="success">Your changes have been made!</Alert>
       <Alert type="error">Something went wrong!</Alert>
       <NewButton></NewButton>
