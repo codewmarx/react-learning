@@ -18,11 +18,14 @@ import { NewButton } from "./NewButton";
 import { CustomButton } from "./CustomButton";
 import { ContactInfo } from "./ContactInfo";
 import { NewsLetter } from "./NewsLetter";
+import { Menu } from "./Menu";
 import "./index.css";
 
 function App() {
   return (
     <div>
+      <Menu />
+
       <ContactInfo />
       <NewsLetter />
       <CustomButton text="Like"></CustomButton>
