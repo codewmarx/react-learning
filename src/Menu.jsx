@@ -7,9 +7,9 @@ export const Menu = () => {
   return (
     <div>
       <h2>My Menu</h2>
-      <MenuItem name="Chocolate" price="100" onOrder={handleOrder} />
-      <MenuItem name="Coke" price="30" onOrder={handleOrder} />
-      <MenuItem name="Burger" price="55" onOrder={handleOrder} />
+      <MenuItem name="Chocolate" price={100} onOrder={handleOrder} />
+      <MenuItem name="Coke" price={30} onOrder={handleOrder} />
+      <MenuItem name="Burger" price={55} onOrder={handleOrder} />
     </div>
   );
 };
