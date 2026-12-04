@@ -21,7 +21,8 @@ import "./index.css";
 function App() {
   return (
     <div>
-      <CustomButton></CustomButton>
+      <CustomButton text="Like"></CustomButton>
+      <CustomButton text="Save"></CustomButton>
       <Alert type="success">Your changes have been made!</Alert>
       <Alert type="error">Something went wrong!</Alert>
       <NewButton></NewButton>

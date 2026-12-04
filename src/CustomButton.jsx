@@ -1,11 +1,9 @@
-export const CustomButton = () => {
-  const handleClick = (e) => {
-    // using event (e)
-    console.log("Which button element was clicked?", e.target);
-    console.log("Button coordinates?", e.clientX, e.clientY);
-    console.log("Which mouse button?", e.button);
-    alert("Saved changes successfully!");
+export const CustomButton = ({ text }) => {
+  const name = "Marko";
+
+  const handleClick = () => {
+    console.log(`Hey ${name}, you just ${text} me.`);
   };
 
-  return <button onClick={handleClick}>Save Changes</button>;
+  return <button onClick={handleClick}>{text}</button>;
 };
