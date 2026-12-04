@@ -16,11 +16,15 @@ import { NameLists } from "./NameLists";
 import { Alert } from "./Alert";
 import { NewButton } from "./NewButton";
 import { CustomButton } from "./CustomButton";
+import { ContactInfo } from "./ContactInfo";
+import { NewsLetter } from "./NewsLetter";
 import "./index.css";
 
 function App() {
   return (
     <div>
+      <ContactInfo />
+      <NewsLetter />
       <CustomButton text="Like"></CustomButton>
       <CustomButton text="Save"></CustomButton>
       <Alert type="success">Your changes have been made!</Alert>
