@@ -20,6 +20,7 @@
 // import { NewsLetter } from "./NewsLetter";
 // import { Menu } from "./Menu";
 import { Counter } from "./Counter";
+import { LoginCard } from "./LoginCard";
 import "./index.css";
 
 function App() {
@@ -27,6 +28,7 @@ function App() {
     <div>
       <h2>React Counter</h2>
       <Counter />
+      <LoginCard />
 
       {/* <Menu />
       <ContactInfo />
