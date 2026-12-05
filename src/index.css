@@ -98,5 +98,7 @@ button {
   margin-top: 15px;
   border: none;
   border-radius: 8px;
+  font-size: 1rem;
+  color: #26e20e;
   margin-right: 5px;
 }
