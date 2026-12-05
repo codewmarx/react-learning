@@ -21,12 +21,14 @@
 // import { Menu } from "./Menu";
 import { Counter } from "./Counter";
 import { LoginCard } from "./LoginCard";
+import { UserDashboard } from "./UserDashboard";
 import "./index.css";
 
 function App() {
   return (
     <div>
       <h2>React Counter</h2>
+      <UserDashboard isPremium={true} />
       <Counter />
       <LoginCard />
 

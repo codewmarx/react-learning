@@ -14,7 +14,7 @@ export const UserDetails = ({
   let roleBadge = null;
   if (role === "admin") {
     roleBadge = <span>♛ Admin</span>;
-  } else if ((role = "vip")) {
+  } else if (role === "vip") {
     roleBadge = <span>💎 VIP</span>;
   }
   //rendering using && operator
